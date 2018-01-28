@@ -16,7 +16,7 @@ ENDPOINTS TO BE COMPLETED
 * POST `/api/updatePassword`
 
 > In addition to all these things,
-1. An index.js file needs to be written to act as a **master router** and **handle authentication**. 
-2. The database needs to be hosted on a server.
+> 1. An index.js file needs to be written to act as a **master router** and **handle authentication**. 
+> 2. The database needs to be hosted on a server.
 
 
