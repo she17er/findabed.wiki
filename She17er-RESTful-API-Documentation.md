@@ -6,8 +6,9 @@ Users
 * GET `/api/searchKeyword`
 > the query is "keyword"
 * GET `/api/userStatus/:_id`
+> it will return user.role 
 * POST `/api/updatePassword/:_id`
-> the query is "password"
+> the body is "password"
 
 Shelters
 * GET `/api/getLocations`
@@ -15,8 +16,6 @@ Shelters
 * POST `/api/newShelters`
 * POST `/api/updateCapacity/:_id`
 
-> In addition to all these things,
-> 1. An index.js file needs to be written to act as a **master router** and **handle authentication**. 
-> 2. The database needs to be hosted on a server.
-
+> The Database is hosted on mLab
+> The Database has been hosted on Heroku @ https://she17er.herokuapp.com/
 
