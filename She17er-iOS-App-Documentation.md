@@ -15,6 +15,12 @@ The iOS app has untested functionality to post a new user to the database.
 
 Here is the user model that is passed. 
 
+This is still under development. Currently 2 screens are passing information to 1 view controller. This is an unstable solution as it does not store data from both screens concurrently, only storing the information of the present screen. 
+This needs to be changed to a 2 screen -> 2 view controller model, where information is flowing from one view controller to the next. 
+
+Refer to this: https://www.youtube.com/watch?v=m2aN0mMMegU
+for instructions
+
 ## INCOMPLETE
 
 There is **no** validation done, to check if the user entered all the details correctly. (Should be changed) 
