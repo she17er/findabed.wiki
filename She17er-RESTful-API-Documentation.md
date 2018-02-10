@@ -1,20 +1,20 @@
 ## Data Endpoints
 
 Users
-* GET `/api/getUsers`
-* POST `/api/newUsers`
-* GET `/api/searchKeyword`
+* GET `she17er.herokuapp.com/api/users/getUsers`
+* POST `she17er.herokuapp.com/api/users/newUsers`
+* GET `she17er.herokuapp.com/api/users/searchKeyword`
 > the query is "keyword"
-* GET `/api/userStatus/:_id`
+* GET `she17er.herokuapp.com/api/users/userStatus/:_id`
 > it will return user.role 
-* POST `/api/updatePassword/:_id`
+* POST `/api/updatePassword/users/:_id`
 > the body is "password"
 
 Shelters
-* GET `/api/getLocations`
-* GET `/api/shelter/:_id`
-* POST `/api/newShelters`
-* POST `/api/updateCapacity/:_id`
+* GET `/api/shelter/getLocations`
+* GET `/api/shelter/shelter/:_id`
+* POST `/api/shelter/newShelters`
+* POST `/api/shelter/updateCapacity/:_id`
 
 > The Database is hosted on mLab
 > The Database has been hosted on Heroku @ https://she17er.herokuapp.com/
