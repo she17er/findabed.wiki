@@ -3,6 +3,8 @@
 Users
 * GET `https://she17er.herokuapp.com/api/users/getUsers`
 * POST `https://she17er.herokuapp.com/api/users/newUsers`
+> password should be encrypted. 
+> check this https://www.npmjs.com/package/bcrypt
 * GET `https://she17er.herokuapp.com/api/users/searchKeyword`
 > the query is "keyword"
 * POST `https://she17er.herokuapp.com/api/users/login`
