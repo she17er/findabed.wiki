@@ -25,5 +25,4 @@ for instructions
 
 There is **no** validation done, to check if the user entered all the details correctly. (Should be changed) 
 
-The login has not been completed. This would work the same way with the Alamofire library as done in registration. Not completed due to error identified in GET request in API (refer to API documentation for more details). 
-
+**ADD PERSISTANCE**
