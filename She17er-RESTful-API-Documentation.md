@@ -11,6 +11,8 @@ Users
 > the req.body is username and password
 * POST `https://she17er.herokuapp.com/api/updatePassword/users/:_id`
 > the body is "password"
+* POST `https://she17er.herokuapp.com/api/users/getUserName`
+> the body is "username"
 
 Shelters
 * GET `https://she17er.herokuapp.com/api/shelter/getLocations`
