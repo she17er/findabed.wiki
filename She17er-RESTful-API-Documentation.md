@@ -14,11 +14,13 @@ Users
 * POST `https://she17er.herokuapp.com/api/users/getUserName`
 > the body is "username"
 
+
 Shelters
 * GET `https://she17er.herokuapp.com/api/shelter/getLocations`
 * GET `https://she17er.herokuapp.com/api/shelter/shelter/:_id`
 * POST `https://she17er.herokuapp.com/api/shelter/newShelters`
 * POST `https://she17er.herokuapp.com/api/shelter/updateCapacity/:_id`
+* GET `https://she17er.herokuapp.com/api/shelter/getShelters`
 
 > The Database is hosted on mLab
 > The Database has been hosted on Heroku @ https://she17er.herokuapp.com/
